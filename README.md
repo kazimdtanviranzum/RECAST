@@ -18,19 +18,6 @@ Everything is built on measured public data. Every number, figure and table in t
 manuscript is generated from this repository and recorded in
 `results/ms_numbers.json`.
 
-## Headline results
-
-- Removing all disruption risk costs a **31.9%** lifecycle carbon premium, rising to
-  **38.2%** without power gating. Embodied emissions supply the entire premium.
-- Learned scheduling reduces California carbon by **1.77% ± 0.38** over 7 seeds.
-  Receding-horizon control reaches **3.39%**, against an **11.47%** perfect
-  foresight bound.
-- **No controller beats immediate dispatch on three of four grids**, because the
-  partial-load energy overhead of deferral exceeds the timing gain. This is a
-  structural property of the problem, not a deficiency of any one controller.
-- Split conformal calibration lifts interval coverage from **61%** to at or above
-  nominal on a disjoint test block, at a **17.7x** search acceleration.
-
 ## Data sources
 
 | Dataset | Provides | Origin |
