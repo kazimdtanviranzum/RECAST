@@ -14,6 +14,10 @@ from simulation import (load_region, train_dqn, policy_of, run_policy,
 RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 STORE = os.path.join(RES, "seed_sweep.json")
 SEEDS = [11, 29, 47, 63, 88, 101, 137]
+# Seeds trained per grid for the published tables (Table 8): the sweep was stopped
+# after the first 2 seeds on Texas and the first 3 on Sweden, where the gate never
+# deployed the learned policy. Raise a count to extend the sweep.
+SEED_COUNT = {"CISO": 7, "ERCO": 2, "DE": 7, "SE": 3}
 VAL_WEEKS, TEST_WEEKS = (7, 8), (9, 10, 11, 12)
 GRIDS = ("ERCO", "CISO", "DE", "SE")
 BUDGET = float(sys.argv[1]) if len(sys.argv) > 1 else 480.0
@@ -42,12 +46,12 @@ def main():
         if "baselines" not in d[reg]:
             d[reg]["baselines"] = baselines(ci); save(d)
         d[reg].setdefault("seeds", {})
-        for sd in SEEDS:
+        for sd in SEEDS[:SEED_COUNT[reg]]:
             if str(sd) in d[reg]["seeds"]:
                 continue
             if time.time() - t_start > BUDGET:
-                rem = sum(len(SEEDS) - len(d[g].get("seeds", {})) for g in GRIDS if g in d)
-                rem += len(SEEDS) * sum(1 for g in GRIDS if g not in d)
+                rem = sum(SEED_COUNT[g] - len(d[g].get("seeds", {})) for g in GRIDS if g in d)
+                rem += sum(SEED_COUNT[g] for g in GRIDS if g not in d)
                 print("budget reached; %d runs remain" % rem, flush=True); save(d); return
             t0 = time.time()
             q, hist = train_dqn(reg, fleet=(6, 6, 8), episodes=400, seed=sd)

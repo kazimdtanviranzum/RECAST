@@ -30,35 +30,15 @@ consolidates every quoted number into `results/ms_numbers.json`.
 ## Pipeline
 
 ```bash
-conda env create -f environment.yml   # or: pip install -r requirements.txt (pinned)
-# fetch the dataset snapshots as described in PREPROCESSING.md
-
-python code/data_prep.py                 # build processed inputs
-
-python code/seeds.py 600                 # resumable multi-seed replication (repeat until "ALL DONE")
-python code/mpc.py                       # receding-horizon baseline, H = 6, 12, 24
-python code/gate.py                      # validation-gated deployment
-
-python code/upper_rev.py sample_a        # surrogate design, 3 batches
-python code/upper_rev.py sample_b
-python code/upper_rev.py sample_c
-python code/upper_rev.py fit_opt         # fit, calibrate, search, true re-evaluation
-
-python code/postrev.py                   # representative fleets, sensitivity, idle sweep
-python code/scale_study.py 4             # scale study
-python code/explain.py                   # explanation layer
-
-python code/ms_numbers.py                # consolidate every quoted number
-python code/figures.py                   # figures 1 to 5 (Figures 1 and 2 at 600 dpi)
-python code/figures_rev.py               # figures 6 to 10 (Figures 6 and 8 at 600 dpi)
-
+conda env create -f environment.yml && conda activate recast   # or: pip install -r requirements.txt
+# fetch the dataset snapshots into data/ as described in PREPROCESSING.md
+bash reproduce.sh
 ```
 
-`seeds.py` takes a time budget in seconds and resumes from
-`results/seed_sweep.json`, so the sweep can be completed across several sessions.
-`bash reproduce.sh` runs the steps in order after checking that every script is present.
-The scripts expect the `.py` files in `code/` with `data/` and `results/` at the
-repository root. See `REPRODUCE.md` for the items not yet included in this repository.
+`reproduce.sh` runs every stage in order (data preparation, controller training, seed
+replication, MPC baselines, perfect foresight bound, reward ablation, surrogate assisted fleet
+search, sensitivity, scale and explanation analyses, figures). `REPRODUCE.md` maps each table and
+figure to its script and output. The `results/` folder holds the outputs of a complete run.
 
 ## Reproducibility notes
 

@@ -124,6 +124,13 @@ ax.set_title("DQN training convergence per region (selected seed)", fontsize=9)
 ax.legend(fontsize=8)
 fig.tight_layout(); save(fig, "fig5_training.png")
 
+# Figures 6 to 10 of the revised manuscript are produced by fig6_operational_rev.py and
+# figures_rev.py from the revised results; the first version panels below read files of the
+# first version (pareto_true.csv) and are kept for reference only.
+import sys
+if not os.path.exists(os.path.join(RES, "pareto_true.csv")):
+    print("Figures 1 to 5 written; Figures 6 to 10 come from figures_rev.py and fig6_operational_rev.py")
+    sys.exit(0)
 # ---------------- Figure 6: operational results ----------------
 low = json.load(open(os.path.join(RES, "lower_level_results.json")))
 orc = json.load(open(os.path.join(RES, "oracle_bounds.json")))

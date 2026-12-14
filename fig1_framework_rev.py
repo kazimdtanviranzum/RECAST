@@ -46,5 +46,8 @@ arrow(0.21, 0.42, 0.21, 0.30); arrow(0.79, 0.42, 0.79, 0.30)
 arrow(0.40, 0.19, 0.60, 0.19, C[2]); hlabel(0.50, 0.225, "explains both levels", C[2])
 
 ax.set_xlim(0, 1); ax.set_ylim(0.04, 1)
-fig.savefig("figs/fig1_framework.png", bbox_inches="tight", dpi=400)
+import os
+_FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures")
+os.makedirs(_FIG, exist_ok=True)
+fig.savefig(os.path.join(_FIG, "fig1_framework.png"), bbox_inches="tight", dpi=600)
 print("saved")

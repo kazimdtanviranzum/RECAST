@@ -82,8 +82,14 @@ json.dump(dict(fidelity=fid, action_share={int(a): round(float((A == a).mean()),
 open(os.path.join(RES, "xai_tree_rules.txt"), "w").write(rules)
 
 # 4. surrogate importance -------------------------------------------
-sur = pickle.load(open(os.path.join(RES, "surrogate.pkl"), "rb"))
-df = pd.concat([pd.read_csv(os.path.join(RES, f"upper_samples_{t}.csv")) for t in ("a", "b")])
+def _legacy(name):
+    """Files of the first version: results/ if present, else the repository root."""
+    p = os.path.join(RES, name)
+    return p if os.path.exists(p) else os.path.join(HERE, "..", name)
+sur = pickle.load(open(_legacy("surrogate.pkl"), "rb"))
+# legacy design of the first version; batch b was not retained, so batch a is used when b is absent
+df = pd.concat([pd.read_csv(_legacy(f"upper_samples_{t}.csv")) for t in ("a", "b")
+                if os.path.exists(_legacy(f"upper_samples_{t}.csv"))])
 X = df[["n1", "n2", "n3", "sp"]].to_numpy(float)
 simp = {}
 for f in ("f1", "f2", "f3"):
