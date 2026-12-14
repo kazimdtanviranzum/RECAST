@@ -1,0 +1,16 @@
+# Executable environment specification for RECAST (matches Table 6 of the manuscript)
+# Create with:  conda env create -f environment.yml  &&  conda activate recast
+name: recast
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.3
+  - pip
+  - git
+  - pip:
+      - numpy==2.4.4
+      - pandas==3.0.2
+      - scipy==1.17.1
+      - scikit-learn==1.8.0
+      - pymoo==0.6.2
+      - matplotlib==3.10.8

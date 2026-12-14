@@ -7,30 +7,31 @@ RECAST couples two decision levels for sustainable computing infrastructure:
   heuristic, a receding-horizon linear program, and a learned deep Q-network policy.
   A validation gate selects among them per grid.
 - **Upper level (planning).** A nondominated sorting search over fleet composition
-  (three Dell PowerEdge generations plus hot spares) trades total lifecycle carbon
+  (three Dell PowerEdge generations plus hot spares) trades total life cycle carbon
   against supply chain disruption resilience and amortized cost, accelerated by a
   conformally calibrated gradient boosted ensemble surrogate.
 - **Explanation layer.** Behavioral permutation importance, counterfactual flip
   points, and decision tree distillation for the controller, plus variable importance
   for the fleet surrogate.
 
-Everything is built on measured public data. Every number, figure and table in the
-manuscript is generated from this repository and recorded in
-`results/ms_numbers.json`.
+Everything is built on measured public data. `REPRODUCE.md` maps every table and
+figure of the manuscript to the script that produces it, and `ms_numbers.py`
+consolidates every quoted number into `results/ms_numbers.json`.
 
 ## Data sources
 
 | Dataset | Provides | Origin |
 |---|---|---|
 | PlanetLab CPU traces | interactive workload | github.com/beloglazov/planetlab-workload-traces |
-| CarbonCast | hourly lifecycle grid carbon intensity (CISO, ERCO, DE, SE) | github.com/carbonfirst/CarbonCast |
+| CarbonCast | hourly life cycle grid carbon intensity (CISO, ERCO, DE, SE) | github.com/carbonfirst/CarbonCast |
 | Boavizta LCA | non-use-phase carbon, yearly energy, lifetime | github.com/Boavizta/environmental-footprint-data |
 | SPECpower ssj2008 | utilization to power curve | distributed with CloudSim |
 
 ## Pipeline
 
 ```bash
-pip install -r requirements.txt
+conda env create -f environment.yml   # or: pip install -r requirements.txt (pinned)
+# fetch the dataset snapshots as described in PREPROCESSING.md
 
 python code/data_prep.py                 # build processed inputs
 
@@ -48,13 +49,16 @@ python code/scale_study.py 4             # scale study
 python code/explain.py                   # explanation layer
 
 python code/ms_numbers.py                # consolidate every quoted number
-python code/figures.py                   # figures 1 to 5 at 400 dpi
-python code/figures_rev.py               # figures 6 to 10 at 400 dpi
+python code/figures.py                   # figures 1 to 5 (Figures 1 and 2 at 600 dpi)
+python code/figures_rev.py               # figures 6 to 10 (Figures 6 and 8 at 600 dpi)
 
 ```
 
 `seeds.py` takes a time budget in seconds and resumes from
 `results/seed_sweep.json`, so the sweep can be completed across several sessions.
+`bash reproduce.sh` runs the steps in order after checking that every script is present.
+The scripts expect the `.py` files in `code/` with `data/` and `results/` at the
+repository root. See `REPRODUCE.md` for the items not yet included in this repository.
 
 ## Reproducibility notes
 
