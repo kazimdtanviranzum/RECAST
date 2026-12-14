@@ -1,0 +1,34 @@
+{
+ "CISO": {
+  "selected": "DQN",
+  "validation": {
+   "DQN": 124.154,
+   "Immediate": 127.569,
+   "CI_Threshold": 127.654
+  }
+ },
+ "ERCO": {
+  "selected": "CI_Threshold",
+  "validation": {
+   "DQN": 193.297,
+   "Immediate": 189.654,
+   "CI_Threshold": 189.635
+  }
+ },
+ "DE": {
+  "selected": "DQN",
+  "validation": {
+   "DQN": 163.338,
+   "Immediate": 163.543,
+   "CI_Threshold": 163.708
+  }
+ },
+ "SE": {
+  "selected": "Immediate",
+  "validation": {
+   "DQN": 16.535,
+   "Immediate": 16.519,
+   "CI_Threshold": 16.528
+  }
+ }
+}

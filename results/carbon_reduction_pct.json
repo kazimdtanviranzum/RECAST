@@ -1,0 +1,26 @@
+{
+ "CISO": {
+  "Immediate": 0.0,
+  "CI_Threshold": -0.06,
+  "RECAST_DQN": 1.77,
+  "RECAST_Gated": 1.77
+ },
+ "ERCO": {
+  "Immediate": 0.0,
+  "CI_Threshold": -0.02,
+  "RECAST_DQN": -2.49,
+  "RECAST_Gated": -0.02
+ },
+ "DE": {
+  "Immediate": 0.0,
+  "CI_Threshold": 0.02,
+  "RECAST_DQN": -0.93,
+  "RECAST_Gated": -0.93
+ },
+ "SE": {
+  "Immediate": 0.0,
+  "CI_Threshold": -0.04,
+  "RECAST_DQN": -0.24,
+  "RECAST_Gated": 0.0
+ }
+}

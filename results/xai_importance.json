@@ -1,0 +1,12 @@
+{
+ "CI_now": 0.435,
+ "CI_mean_6h": 0.2408,
+ "CI_min_12h": 0.2068,
+ "CI_percentile": 0.2917,
+ "Backlog": 0.0213,
+ "Min_slack": 0.2385,
+ "Headroom": 0.0466,
+ "Hour_sin": 0.2793,
+ "Hour_cos": 0.2068,
+ "Capacity": 0.0051
+}

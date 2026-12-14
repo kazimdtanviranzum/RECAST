@@ -1,0 +1,41 @@
+{
+ "probability": {
+  "p=0.1": {
+   "Min carbon": 783.2,
+   "Balanced": 83.2,
+   "Min risk": 0.0
+  },
+  "p=0.3": {
+   "Min carbon": 3776.5,
+   "Balanced": 740.8,
+   "Min risk": 0.0
+  },
+  "p=0.5": {
+   "Min carbon": 5480.0,
+   "Balanced": 1331.9,
+   "Min risk": 10.0
+  },
+  "p=0.7": {
+   "Min carbon": 6447.6,
+   "Balanced": 1609.8,
+   "Min risk": 9.2
+  }
+ },
+ "lead": {
+  "4 to 8": {
+   "Min carbon": 507.0,
+   "Balanced": 3.3,
+   "Min risk": 0.0
+  },
+  "26 to 52": {
+   "Min carbon": 3776.5,
+   "Balanced": 740.8,
+   "Min risk": 0.0
+  },
+  "52 to 78": {
+   "Min carbon": 5371.0,
+   "Balanced": 1237.5,
+   "Min risk": 2.8
+  }
+ }
+}

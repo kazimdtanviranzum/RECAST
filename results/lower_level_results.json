@@ -1,0 +1,122 @@
+{
+ "CISO": {
+  "Immediate": {
+   "energy": 496.638,
+   "carbon": 136.505,
+   "unserved": 0.0,
+   "delay": 5.628,
+   "served": 28367.76
+  },
+  "CI_Threshold": {
+   "energy": 496.764,
+   "carbon": 136.586,
+   "unserved": 0.0,
+   "delay": 5.68,
+   "served": 28367.76
+  },
+  "RECAST_DQN": {
+   "energy": 528.337,
+   "carbon": 134.094,
+   "unserved": 0.0,
+   "delay": 12.978,
+   "served": 28001.263
+  },
+  "RECAST_Gated": {
+   "energy": 528.337,
+   "carbon": 134.094,
+   "unserved": 0.0,
+   "delay": 12.978,
+   "served": 28001.263
+  }
+ },
+ "ERCO": {
+  "Immediate": {
+   "energy": 496.638,
+   "carbon": 195.804,
+   "unserved": 0.0,
+   "delay": 5.628,
+   "served": 28367.76
+  },
+  "CI_Threshold": {
+   "energy": 496.898,
+   "carbon": 195.848,
+   "unserved": 0.0,
+   "delay": 5.658,
+   "served": 28367.76
+  },
+  "RECAST_DQN": {
+   "energy": 513.015,
+   "carbon": 200.687,
+   "unserved": 0.0,
+   "delay": 12.931,
+   "served": 26987.033
+  },
+  "RECAST_Gated": {
+   "energy": 496.898,
+   "carbon": 195.848,
+   "unserved": 0.0,
+   "delay": 5.658,
+   "served": 28367.76
+  }
+ },
+ "DE": {
+  "Immediate": {
+   "energy": 496.638,
+   "carbon": 204.408,
+   "unserved": 0.0,
+   "delay": 5.628,
+   "served": 28367.76
+  },
+  "CI_Threshold": {
+   "energy": 496.738,
+   "carbon": 204.374,
+   "unserved": 0.0,
+   "delay": 5.672,
+   "served": 28367.76
+  },
+  "RECAST_DQN": {
+   "energy": 511.846,
+   "carbon": 206.301,
+   "unserved": 0.0,
+   "delay": 20.957,
+   "served": 27316.518
+  },
+  "RECAST_Gated": {
+   "energy": 511.846,
+   "carbon": 206.301,
+   "unserved": 0.0,
+   "delay": 20.957,
+   "served": 27316.518
+  }
+ },
+ "SE": {
+  "Immediate": {
+   "energy": 496.638,
+   "carbon": 19.384,
+   "unserved": 0.0,
+   "delay": 5.628,
+   "served": 28367.76
+  },
+  "CI_Threshold": {
+   "energy": 496.767,
+   "carbon": 19.391,
+   "unserved": 0.0,
+   "delay": 5.667,
+   "served": 28367.76
+  },
+  "RECAST_DQN": {
+   "energy": 497.403,
+   "carbon": 19.43,
+   "unserved": 0.0,
+   "delay": 6.182,
+   "served": 28326.379
+  },
+  "RECAST_Gated": {
+   "energy": 496.638,
+   "carbon": 19.384,
+   "unserved": 0.0,
+   "delay": 5.628,
+   "served": 28367.76
+  }
+ }
+}

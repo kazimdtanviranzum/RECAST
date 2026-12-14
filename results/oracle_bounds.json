@@ -1,0 +1,30 @@
+{
+ "CISO": {
+  "immediate_kg": 136.505,
+  "batch_asap_kg": 74.859,
+  "batch_oracle_kg": 59.929,
+  "oracle_total_kg": 121.57,
+  "oracle_red_pct": 10.94
+ },
+ "ERCO": {
+  "immediate_kg": 195.804,
+  "batch_asap_kg": 107.222,
+  "batch_oracle_kg": 98.058,
+  "oracle_total_kg": 186.64,
+  "oracle_red_pct": 4.68
+ },
+ "DE": {
+  "immediate_kg": 204.408,
+  "batch_asap_kg": 112.341,
+  "batch_oracle_kg": 98.45,
+  "oracle_total_kg": 190.52,
+  "oracle_red_pct": 6.8
+ },
+ "SE": {
+  "immediate_kg": 19.384,
+  "batch_asap_kg": 10.599,
+  "batch_oracle_kg": 10.116,
+  "oracle_total_kg": 18.9,
+  "oracle_red_pct": 2.49
+ }
+}

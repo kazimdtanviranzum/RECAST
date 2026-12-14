@@ -1,0 +1,47 @@
+{
+ "metrics": {
+  "f1": {
+   "r2": 0.939,
+   "rmse": 13.7735,
+   "mean_std": 6.5529,
+   "coverage95_raw": 0.61,
+   "conformal_lambda": 4.208,
+   "coverage95_cal": 0.976,
+   "n_train": 130,
+   "n_cal": 39,
+   "n_test": 41
+  },
+  "f2": {
+   "r2": 0.7847,
+   "rmse": 4278.274,
+   "mean_std": 2595.0383,
+   "coverage95_raw": 0.976,
+   "conformal_lambda": 0.967,
+   "coverage95_cal": 0.976,
+   "n_train": 130,
+   "n_cal": 39,
+   "n_test": 41
+  },
+  "f3": {
+   "r2": 0.956,
+   "rmse": 64.4135,
+   "mean_std": 41.2959,
+   "coverage95_raw": 0.78,
+   "conformal_lambda": 2.312,
+   "coverage95_cal": 1.0,
+   "n_train": 130,
+   "n_cal": 39,
+   "n_test": 41
+  }
+ },
+ "speed": {
+  "true_eval_s": 1.016,
+  "surrogate_eval_s": 0.00021,
+  "nsga_evals": 3840,
+  "nsga_time_surrogate_s": 0.8,
+  "nsga_time_true_est_s": 3900.0,
+  "speedup": 18.1,
+  "fit_s": 1.7,
+  "n_design": 210
+ }
+}

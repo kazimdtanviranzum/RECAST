@@ -1,0 +1,52 @@
+{
+ "Min carbon": {
+  "n1": 0,
+  "n2": 5,
+  "n3": 5,
+  "sp": 0,
+  "f1": 202.976,
+  "f2": 3902.758,
+  "f3": 505.737,
+  "op_carbon": 138.955,
+  "emb_carbon": 64.021,
+  "risk_mean": 909.294,
+  "risk_q95": 5734.345,
+  "risk_cvar90": 6955.159,
+  "energy": 502.57
+ },
+ "Balanced": {
+  "n1": 1,
+  "n2": 5,
+  "n3": 7,
+  "sp": 0,
+  "f1": 215.106,
+  "f2": 740.837,
+  "f3": 624.17,
+  "op_carbon": 132.353,
+  "emb_carbon": 82.753,
+  "risk_mean": 161.337,
+  "risk_q95": 1159.001,
+  "risk_cvar90": 1569.001,
+  "energy": 512.25
+ },
+ "Min risk": {
+  "n1": 3,
+  "n2": 5,
+  "n3": 7,
+  "sp": 6,
+  "f1": 267.628,
+  "f2": 0.0,
+  "f3": 965.922,
+  "op_carbon": 134.404,
+  "emb_carbon": 133.224,
+  "risk_mean": 0.0,
+  "risk_q95": 0.0,
+  "risk_cvar90": 0.0,
+  "energy": 525.66
+ },
+ "premium_pct": 31.85,
+ "cost_premium_pct": 90.99,
+ "emb_delta": 69.2,
+ "op_delta": -4.55,
+ "n_nondom": 21
+}

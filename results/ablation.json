@@ -1,0 +1,36 @@
+{
+ "CISO": {
+  "A": {
+   "carbon": 135.937,
+   "red_pct": 0.42,
+   "served": 24840.5
+  },
+  "B": {
+   "carbon": 133.652,
+   "red_pct": 2.09,
+   "served": 28115.8
+  },
+  "C": {
+   "raw_red_pct": 1.77,
+   "gated_red_pct": 1.77,
+   "n_seeds": 7
+  }
+ },
+ "ERCO": {
+  "A": {
+   "carbon": 197.077,
+   "red_pct": -0.65,
+   "served": 24840.5
+  },
+  "B": {
+   "carbon": 200.077,
+   "red_pct": -2.18,
+   "served": 27575.1
+  },
+  "C": {
+   "raw_red_pct": -2.52,
+   "gated_red_pct": -0.02,
+   "n_seeds": 2
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "fidelity": {
+  "2": {
+   "fidelity_train": 0.8304,
+   "fidelity_test": 0.7887
+  },
+  "3": {
+   "fidelity_train": 0.869,
+   "fidelity_test": 0.8214
+  },
+  "4": {
+   "fidelity_train": 0.9048,
+   "fidelity_test": 0.8065
+  },
+  "5": {
+   "fidelity_train": 0.9375,
+   "fidelity_test": 0.8125
+  }
+ },
+ "action_share": {
+  "0": 0.43,
+  "1": 0.022,
+  "2": 0.162,
+  "3": 0.006,
+  "4": 0.379
+ },
+ "n_states": 672,
+ "n_cf": 74,
+ "cf_flip_median": 0.24799999594688416,
+ "cf_flip_iqr": [
+  0.15524999797344208,
+  0.37074999511241913
+ ]
+}

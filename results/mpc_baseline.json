@@ -1,0 +1,94 @@
+{
+ "CISO": {
+  "H6": {
+   "energy": 487.437,
+   "carbon": 134.46,
+   "unserved": 0.0,
+   "delay": 28.628,
+   "served": 25963.835
+  },
+  "H12": {
+   "energy": 496.853,
+   "carbon": 132.584,
+   "unserved": 0.0,
+   "delay": 28.241,
+   "served": 25958.983
+  },
+  "H24": {
+   "energy": 500.332,
+   "carbon": 131.88,
+   "unserved": 0.0,
+   "delay": 24.835,
+   "served": 25997.566
+  }
+ },
+ "ERCO": {
+  "H6": {
+   "energy": 491.344,
+   "carbon": 198.647,
+   "unserved": 0.0,
+   "delay": 28.628,
+   "served": 26103.954
+  },
+  "H12": {
+   "energy": 497.222,
+   "carbon": 197.818,
+   "unserved": 0.0,
+   "delay": 28.416,
+   "served": 26286.61
+  },
+  "H24": {
+   "energy": 499.8,
+   "carbon": 197.494,
+   "unserved": 0.0,
+   "delay": 24.762,
+   "served": 26255.877
+  }
+ },
+ "DE": {
+  "H6": {
+   "energy": 486.763,
+   "carbon": 206.016,
+   "unserved": 0.0,
+   "delay": 28.628,
+   "served": 25813.593
+  },
+  "H12": {
+   "energy": 496.279,
+   "carbon": 204.953,
+   "unserved": 0.0,
+   "delay": 28.486,
+   "served": 25960.137
+  },
+  "H24": {
+   "energy": 499.965,
+   "carbon": 204.122,
+   "unserved": 0.0,
+   "delay": 25.618,
+   "served": 25998.577
+  }
+ },
+ "SE": {
+  "H6": {
+   "energy": 485.911,
+   "carbon": 19.769,
+   "unserved": 0.0,
+   "delay": 28.628,
+   "served": 25668.217
+  },
+  "H12": {
+   "energy": 490.616,
+   "carbon": 19.817,
+   "unserved": 0.0,
+   "delay": 28.248,
+   "served": 25756.968
+  },
+  "H24": {
+   "energy": 494.866,
+   "carbon": 19.905,
+   "unserved": 0.0,
+   "delay": 26.294,
+   "served": 25769.126
+  }
+ }
+}
